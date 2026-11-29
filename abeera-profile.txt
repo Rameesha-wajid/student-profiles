@@ -1,0 +1,10 @@
+Student Profile
+
+Name: Abeera Mustafa
+Registration Number: 24-SE-59
+Department: Software Engineering
+
+Interests:
+* Web Development
+* React
+* DataBase SQL
