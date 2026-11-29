@@ -7,4 +7,4 @@ Department: Software Engineering
 Skills: HTML, CSS, JavaScript, React
 University: UET Taxila
 
-Welcome to Web Engineering and GitHub Collaboration Lab.
+Welcome to Web Engineering Lab.
